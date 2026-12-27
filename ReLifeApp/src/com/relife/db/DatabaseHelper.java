@@ -6,11 +6,20 @@ import java.util.*;
 import com.relife.model.User;
 
 
+package com.relife.db;
+
+import java.sql.*;
+import java.util.*;
+
+import com.relife.model.User;
+
+
 public class DatabaseHelper {
-    private static final String URL = "jdbc:mysql://localhost:3306/relife_db";
-    private static final String USER = "root";
-    private static final String PASSWORD = "root17";
-    
+    private static final String URL = System.getenv().getOrDefault(
+            "RELIFE_DB_URL", "jdbc:mysql://localhost:3306/relife_db");
+    private static final String USER = System.getenv().getOrDefault("RELIFE_DB_USERNAME", "root");
+    private static final String PASSWORD = System.getenv().getOrDefault("RELIFE_DB_PASSWORD", "");
+
     static {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
