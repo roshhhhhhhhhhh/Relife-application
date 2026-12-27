@@ -6,14 +6,6 @@ import java.util.*;
 import com.relife.model.User;
 
 
-package com.relife.db;
-
-import java.sql.*;
-import java.util.*;
-
-import com.relife.model.User;
-
-
 public class DatabaseHelper {
     private static final String URL = System.getenv().getOrDefault(
             "RELIFE_DB_URL", "jdbc:mysql://localhost:3306/relife_db");
