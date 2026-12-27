@@ -1,0 +1,17 @@
+# Java / Maven
+*.class
+target/
+**/target/
+ReLifeApp/bin/
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
